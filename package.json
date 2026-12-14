@@ -1,0 +1,13 @@
+{
+  "name": "hemazhub-functions",
+  "description": "HemaZHub 24/7 doubt assistant (Cloud Function askDoubt)",
+  "private": true,
+  "main": "index.js",
+  "engines": { "node": "22" },
+  "scripts": { "test": "node test.js" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.20.0",
+    "firebase-admin": "^14.6.0",
+    "firebase-functions": "^7.4.0"
+  }
+}
